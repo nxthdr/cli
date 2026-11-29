@@ -31,6 +31,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
+      - name: Rust toolchain
+        run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - name: Verify tag matches Cargo.toml version
         run: |
